@@ -1,0 +1,6 @@
+id=oplus-camera-camellia
+name=OplusCamera 6 Port (camellia)
+version=v1.0-cam6
+versionCode=100
+author=aLpHa-Git-69 (based on Pedestrian t.me/pedestrian1603 oplus-camera-8t)
+description=OplusCamera 6.020.291 for camellia (MT6833) OxygenOS 16 with patched Camera Unit SDK and MTK Android 16 APS ODM overlay

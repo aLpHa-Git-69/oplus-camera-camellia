@@ -1,0 +1,11 @@
+*.zip
+*.apk
+*.so
+*.bin
+*.jar
+*.dex
+__pycache__/
+mount.log
+work/
+downloads/
+out/

@@ -1,0 +1,467 @@
+[
+  {
+    "VendorTag": "com.oplus.sat.superphoto.zoom.ratio.range",
+    "Type": "Float",
+    "Count": "4",
+    "Value": "1.5,1.9,1.9,20.1"
+  },
+  {
+    "VendorTag": "com.oplus.sat.fusion.zoom.ratio.range",
+    "Type": "Float",
+    "Count": "2",
+    "Value": "0.7,0.99"
+  },
+  {
+    "VendorTag": "com.oplus.sat.hdr.fusion.zoom.ratio.range",
+    "Type": "Float",
+    "Count": "2",
+    "Value": "0.59,0.69"
+  },
+  {
+    "VendorTag": "com.oplus.asd.low.memory.params",
+    "Type": "String",
+    "Count": "2",
+    "Value": "120, 2500000000",
+    "Comment": "skipFrameNum, lowMemoryThreshold"
+  },
+  {
+    "VendorTag": "com.oplus.sat.hdr.zoom.ratio.range",
+    "Type": "Float",
+    "Count": "2",
+    "Value": "0.99,1.09"
+  },
+  {
+    "VendorTag": "com.oplus.sat.normal.zoom.ratio.range",
+    "Type": "Float",
+    "Count": "4",
+    "Value": "1.1,1.4,1.9,1.9"
+  },
+  {
+    "VendorTag": "com.oplus.super.night.range.max.zoom.ratio",
+    "Type": "Float",
+    "Count": "1",
+    "Value": "-1"
+  },
+  {
+    "VendorTag": "com.oplus.sat.ultrawide.zoom.range",
+    "Type": "Float",
+    "Count": "2",
+    "Value": "0.6,1.0"
+  },
+  {
+    "VendorTag": "com.oplus.sat.main.zoom.range",
+    "Type": "Float",
+    "Count": "2",
+    "Value": "1.0,2.0"
+  },
+  {
+    "VendorTag": "com.oplus.sat.tele.zoom.range",
+    "Type": "Float",
+    "Count": "2",
+    "Value": "2.0,20.0"
+  },
+  {
+    "VendorTag": "com.oplus.sat.ainight.max.zoom.ratio",
+    "Type": "Float",
+    "Count": "1",
+    "Value": "1.09"
+  },
+  {
+    "VendorTag": "com.oplus.sat.supernight.frame.zoom.ratio",
+    "Type": "Float",
+    "Count": "1",
+    "Value": "1.41"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.sn.skelname",
+    "Type": "String",
+    "Count": "2",
+    "Value": "libarcsoft_hdrplus_hvx_skel_20031.so, libarcsoft_portraitsn_hvx_skel_20031.so",
+    "Comment": "rear, front"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.bokeh",
+    "Type": "Int32",
+    "Count": "81",
+    "Value": "  180,      2,    1,             0,            0,                     8,                   800,            4096,3072,4096,3072,4096,3072,4096,3072,1,0,        2880,2160,2880,2160,2880,2160,2880,2160,1,0,\n              0,        2,    1,             0,            0,                     8,                   800,            4096,3072,4096,3072,4096,3072,4096,3072,1,0,        1440,1080,1440,1080,1440,1080,1440,1080,1,0,\n              277,      2,    1,             1,            0,                     8,                   800,            4000,3000,4000,3000,4000,3000,4000,3000,1,0,        4096,3072,4096,3072,4096,3072,4096,3072,1,0",
+    "Comment": "rotation, mode, dualCalitype,  isTeleMaster, isAppSetBlurintensity, foregroundBlurScale, runTimeMemSize, masterImageInfo /*struct cameraImageSize_t*/,       slaveImageInfo /*struct cameraImageSize_t*/"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.rtb",
+    "Type": "Int32",
+    "Count": "69",
+    "Value": "  180 /*rotation*/, 1 /*focusRectValid*/, 1 /*refocusOn*/, 2 /*refocus_mode*/, 6 /*foregroundBlurScale*/, 12 /*curveVal*/, 200 /*farDistanceThres*/, 10 /*nearDistanceThres*/, 6000 /*lowLightTriggerIsoHigh*/, 5600 /*lowLightTriggerIsoLow*/,\n                   1280 /*ispOutWidth*/, 960 /*ispOutHeight*/, 0 /*c2sReSizeTypeMaster*/, 2 /*s2iReSizeTypeMaster*/, 1 /*c2sReSizeTypeSlave*/, 2 /*s2iReSizeTypeSlave*/,\n                   4096 /*masterPictureWidth*/,3072 /*masterPictureHeight*/, 2880 /*slavePictureWidth*/, 2160 /*slavePictureHeight*/, 0 /*isTeleMaster*/,\n              0 /*rotation*/, 1 /*focusRectValid*/, 1 /*refocusOn*/, 2 /*refocus_mode*/, 6 /*foregroundBlurScale*/, 12 /*curveVal*/, 200 /*farDistanceThres*/, 10 /*nearDistanceThres*/, 6000 /*lowLightTriggerIsoHigh*/, 5600 /*lowLightTriggerIsoLow*/,\n                   1440 /*ispOutWidth*/, 1080 /*ispOutHeight*/, 0 /*c2sReSizeTypeMaster*/, 2 /*s2iReSizeTypeMaster*/, 1 /*c2sReSizeTypeSlave*/, 2 /*s2iReSizeTypeSlave*/,\n                   4000 /*masterPictureWidth*/,3000 /*masterPictureHeight*/, 2816 /*slavePictureWidth*/, 2112 /*slavePictureHeight*/, 0 /*isTeleMaster*/,\n              277 /*rotation*/, 1 /*focusRectValid*/, 1 /*refocusOn*/, 2 /*refocus_mode*/, 6 /*foregroundBlurScale*/, 12 /*curveVal*/, 400 /*farDistanceThres*/, 30 /*nearDistanceThres*/, 6000 /*lowLightTriggerIsoHigh*/, 5600 /*lowLightTriggerIsoLow*/,\n                   1280 /*ispOutWidth*/, 960 /*ispOutHeight*/, 0 /*c2sReSizeTypeMaster*/, 2 /*s2iReSizeTypeMaster*/, 1 /*c2sReSizeTypeSlave*/, 2 /*s2iReSizeTypeSlave*/,\n                   4000 /*masterPictureWidth*/,3000 /*masterPictureHeight*/, 4096 /*slavePictureWidth*/, 3072 /*slavePictureHeight*/, 1 /*isTeleMaster*/,\n              150 /*luxThreshold*/, 1 /*dualCaliType*/, 76/*focusDistanceThresholdFallingFace*/, 80/*focusDistanceThresholdRisingFace*/, 100 /*blurSlope*/, 0 /*blurIntercept*/",
+    "Comment": "JsonParamsRtb: include rear and front"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.rectify",
+    "Type": "Int32",
+    "Count": "8",
+    "Value": "  6,           2,                 -1,                    3441,        50,           210,              1,              1",
+    "Comment": "satCameraId, ultraWideCameraId, frontUltraWideCameraId, caliDataLen, estimateTime, runTimeMemSize,  userArcPreview, useArcCapture"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.rotatemirror",
+    "Type": "Int32",
+    "Count": "2",
+    "Value": "  42,           0",
+    "Comment": "estimateTime, runTimeMemSize"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.singleblur",
+    "Type": "Int32",
+    "Count": "2",
+    "Value": "  240,          50",
+    "Comment": "estimateTime, runTimeMemSize"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.upscale",
+    "Type": "Int32",
+    "Count": "7",
+    "Value": "  250,          50,             4,                          1600,            16777216,      8192,            6144",
+    "Comment": "estimateTime, runTimeMemSize, numberOfProcessingThreads, ultraHighSharpen, bufferSize16M, outputWidth8000, outputWidth6000"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.watermark",
+    "Type": "Int32",
+    "Count": "2",
+    "Value": "  3,            0",
+    "Comment": "estimateTime, runTimeMemSize"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.ainight.face",
+    "Type": "Float",
+    "Count": "5",
+    "Value": "435,450,-1.0,0.15,0.05",
+    "Comment": "lux_1,lux_2,shading_correction_strength_1,shading_correction_strength_2,shading_correction_strength_3"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.videoblur",
+    "Type": "Int32",
+    "Count": "2",
+    "Value": "  270,          200",
+    "Comment": "estimateTime, runTimeMemSize"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.superphoto",
+    "Type": "Int32",
+    "Count": "13",
+    "Value": "  450,          4096,           4096,             90,            90,             150,      300,      600,      150,      250,      350,      600,      1",
+    "Comment": "estimateTime, inputStrideMax, inputScanlineMax, ShotGainThres, BoostGainThres, type0_2X, type0_2X, type0_2X, type1_2X, type1_3X, type1_4X, type1_6X, useLegacyMode"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.hdr.sensorname",
+    "Type": "String",
+    "Count": "5",
+    "Value": "default,\n            imx586,\n            imx319,\n            hi846,\n            s5kgw1",
+    "Comment": "suport max 20 sensor name"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.hdr.chromatixname",
+    "Type": "String",
+    "Count": "2",
+    "Value": "default,\n            imx586_19125",
+    "Comment": "suport max 20 chromatix name"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.hdr",
+    "Type": "Int32",
+    "Count": "750",
+    "Value": "\n            3,\n            0, 50, 60, 25, 0, 0,\n            6,\n            0, 0, 0,\n            250, 350, 700, 900, 300, 500, 900, 1200,\n            9000, 12000, 16000, 21000, 12000, 15000, 19000, 24000,\n            25, 3, -8,\n            25, 3, -10,\n            25, 3, -8,\n            25, 3, 0,\n            25, 3, 0,\n            25, 3, 0,\n            1, 0, 1,\n            250, 350, 700, 900, 300, 500, 900, 1200,\n            13000, 16000, 19000, 27500, 16000, 19000, 23000, 28000,\n            25, 6, -3,\n            25, 3, -2,\n            25, 3, -2,\n            25, 3, 0,\n            25, 3, 0,\n            25, 3, 0,\n            1, 1, 1,\n            250, 350, 700, 900, 300, 500, 900, 1200,\n            8000, 11000, 15000, 20000, 11000, 14000, 18000, 23000,\n            25, 6, -3,\n            25, 3, -2,\n            25, 3, -2,\n            25, 3, 0,\n            25, 3, 0,\n            25, 3, 0,\n            2, 0, 1,\n            250, 350, 700, 900, 300, 500, 900, 1200,\n            9000, 12000, 16000, 21000, 12000, 15000, 19000, 24000,\n            25, 6, -3,\n            25, 3, -7,\n            25, 3, -4,\n            25, 3, 0,\n            25, 3, 0,\n            25, 3, 0,\n            3, 0, 1,\n            250, 350, 700, 900, 300, 500, 900, 1200,\n            9000, 14000, 20000, 23000, 12000, 15000, 19000, 24000,\n            25, 6, -3,\n            25, 3, -3,\n            25, 3, 2,\n            25, 3, 0,\n            25, 3, 0,\n            25, 3, 0,\n            4, 0, 1,\n            250, 350, 700, 900, 300, 500, 900, 1200,\n            9000, 14000, 20000, 23000, 12000, 15000, 19000, 24000,\n            25, 6, -3,\n            25, 3, -3,\n            25, 3, 2,\n            25, 3, 0,\n            25, 3, 0,\n            25, 3, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,\n            470,\n            160",
+    "Comment": "\n            inputImgNum,\n            RingNoiseLevel,//0- QUALITY_FIRST, 1- PERFORMANCE_FIRST\n            SharpLevel, ColorDenoiseLevel, LuminDenoiseLevel, DenoiserType, needNcf,\n            paramCfgNum,\n            sensorType // index of sensorname in com.oplus.aps.params.hdr.sensorname\n            chromatixType, // index of chromatixname in com.oplus.aps.params.hdr.sensorname\n            triggerType, 0 - iso, 1 - lux\n            iso outdoor_start, outdoor_end, indoor_start, indoor_end, for face ...\n            lux outdoor_start, outdoor_end, indoor_start, indoor_end, for face ... real lux_index * 100\n            for no face input params\n            outdoor_tonelength, outdoor_saturation, outdoor_brightness\n            indoor_tonelength, indoor_saturation, indoor_brightness\n            indoor_tonelength, indoor_saturation, indoor_brightness\n            for face input params\n            outdoor_tonelength, outdoor_saturation, outdoor_brightness\n            indoor_tonelength, indoor_saturation, indoor_brightness\n            indoor_tonelength, indoor_saturation, indoor_brightness\n            paramCfg1 ~ paramCfg19,\n            estimateTime,\n            runTimeMemSize"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.llhdr",
+    "Type": "Int32",
+    "Count": "10",
+    "Value": "\n            5,\n            50, 0, 50, 20, 0, 0, 0,\n            18,\n            260",
+    "Comment": "\n            inputImgNum,\n            i32Intensity, i32LightIntensity, i32Saturation, i32SharpenIntensity, i32YReprocIntensity, i32UVReprocIntensity, bEnableFDInside\n            estimateTime,\n            runTimeMemSize"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.pf",
+    "Type": "Float",
+    "Count": "3",
+    "Value": "1, 0.6, 0.6",
+    "Comment": "/*skinSoftenLevelSlope*/wide, main, tele"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.fusion",
+    "Type": "Int32",
+    "Count": "24",
+    "Value": "\n            1,\n            3230,\n            2578,\n            107346344, 2,\n            80201820, 0,\n            19809790, 3,\n            3264, 2448, 3264, 2448,\n            8000, 6000, 4000, 3000,\n            4208, 3120, 4000, 3000,\n            700,\n            300,\n            1",
+    "Comment": "\n            defaultCameraId,\n            calibrationSizeUW,\n            calibrationSizeWT,\n            fovMap0~2 {iFov/fFov*1000000/, cameraId}\n            CameraInfo0~1 {i32ActiveRangeWidth, i32ActiveRangeHeight, i32FetchWindowBasedOnCalWidth, i32FetchWindowBasedOnCalHeight}\n            estimateTime,\n            runTimeMemSize,\n            proFusion"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.filter",
+    "Type": "Int32",
+    "Count": "11",
+    "Value": "\n            1,\n            20,\n            20,\n            4096,\n            4096,\n            -70, 44, 83, 25, -74, 98",
+    "Comment": "\n            paramCfgNum,\n            estimateTime,\n            estimateTime,\n            inputStrideMax,\n            inputScanlineMax,\n            vignetteAmount, vignetteFeather, vignetteHighlights, vignetteExposure, vignetteRoundness, vignetteSize"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.asd.force.enable",
+    "Type": "Int32",
+    "Count": "1",
+    "Value": "1",
+    "Comment": "when hdr off, 20031 and 20061 also need hdrDetection to decsion whether run chdr or not"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.asd.vdlibneed.sensorname",
+    "Type": "String",
+    "Count": "10",
+    "Value": "\n            s5k3m5,\n            imx398,\n            imx766_uw,\n            imx766,\n            imx319,\n            imx471,\n            s5kgd1sp,\n            imx616,\n            imx615,\n            hi846",
+    "Comment": "\n            suport max 10 config sensor type"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.asd.vdlibneed",
+    "Type": "Float",
+    "Count": "156",
+    "Value": "\n            20, 110, 20, 110, 2500, 1.0, 1.0, 0.3, 0, 0.3, 0, 1.35,\n            10, 100, 10, 100, 2500, 1.0, 1.0, 0.3, 0, 0.3, 0, 1.35,\n            12, 80, 12, 70, 2500, 1.0, 1.0, 0.3, 0, 0.3, 0, 1.35,\n            12, 80, 8, 45, 1300, 1.0, 1.0, 0.3, 0, 0.3, 0, 1.35,\n            20, 110, 10, 55, 1600, 1.0, 1.0, 0.3, 0, 0.3, 0, 1.35,\n            20, 100, 20, 120, 600, 0.7, 0.68, 0.7, 2.8, 0.7, 3, 1.35,\n            18, 90, 18, 90, 600, 0.7, 0.68, 0.7, 2.8, 0.7, 3, 1.35,\n            8,  45, 8, 45, 5800, 1.0, 1.0, 0.3, 1.0, 0.3, 0, 1.35,\n            8,  45, 8, 45, 5800, 1.0, 1.0, 0.3, 1.0, 0.3, 0, 1.35,\n            12, 45, 8, 45, 1300, 1.0, 1.0, 0.3, 0, 0.3, 0, 1.35,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.35,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.35,\n            0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.35",
+    "Comment": "\n            vd_hdr_threshold, vd_hdr_threshold_face, vd_hdr_threshold_of_llhdr, vd_hdr_threshold_face_of_llhdr, llhdr_iso_thd, vd_hdr_thd_scale, vd_hdr_thd_scale_lowlight, face_backlit_thd, face_backlit_ratio, face_backlit_thd_low, face_backlit_ratio_low, asd_focus_distance_threshold,\n            from sensor 1-sensor 13"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.engine",
+    "Type": "Int32",
+    "Count": "5",
+    "Value": "4, 1, 0, 1000, 0",
+    "Comment": "numberOfCores, enableHexagonHVX, enableVPU, dspTimeout, processMode"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.sensorname.iso",
+    "Type": "String",
+    "Count": "21",
+    "Value": "default,\n            imx362,\n            imx362_face,\n            imx586,\n            imx586_fusion,\n            imx586_face,\n            imx586_face_fusion,\n            imx319,\n            imx319_fusion,\n            imx319_face,\n            imx319_face_fusion,\n            s5k3m5sx,\n            s5k3m5sx_face,\n            s5kgw1,\n            s5kgw1_face,\n            hi846,\n            hi846_face,\n            imx616,\n            imx616_face,\n            imx471,\n            s5kgd1sp",
+    "Comment": "suport max 50 config"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.s5kgd1sp",
+    "Type": "Int32",
+    "Count": "121",
+    "Value": "\n            6,\n            100,\n            0, 0, 80, 0, 0, 1, 25, 0, 1, 0,\n            1, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            500,\n            0, 0, 80, 0, 0, 2, 25, 0, 1, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            900,\n            20, 30, 80, 0, 0, 2, 25, 0, 1, 0,\n            2, 1, 1, 0, 0, 0,\n            -1, 0, 0,\n            1500,\n            20, 50, 80, 0, 0, 2, 25, 0, 1, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            2200,\n            30, 50, 80, 0, 0, 2, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            3100,\n            60, 100, 80, 0, 0, 2, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber],\n            isoZoneNumber indicates how many ISO Zone supported,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber] indicate there is\n            an array of BlurlessAlgoParamsByIso_t to each ISO value"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx471",
+    "Type": "Int32",
+    "Count": "181",
+    "Value": "\n            9,\n            100,\n            0, 0, 60, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            300,\n            0, 0, 60, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            700,\n            20, 0, 60, 0, 0, 3, 25, 0, 1, 0,\n            2, 1, 1, 0, 0, 0,\n            -1, 0, 0,\n            1300,\n            30, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            2100,\n            40, 50, 80, 0, 0, 3, 25, 0, 1, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            2700,\n            70, 100, 50, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            100, 200, 50, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            100, 200, 50, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 300, 50, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber],\n            isoZoneNumber indicates how many ISO Zone supported,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber] indicate there is\n            an array of BlurlessAlgoParamsByIso_t to each ISO value"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx362",
+    "Type": "Int32",
+    "Count": "181",
+    "Value": "\n            9,\n            100,\n            100, 100, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            200,\n            200, 100, 120, 0, 0, 0, 15, 1, 0, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            300, 100, 120, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            300, 100, 120, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            300, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            300, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            300, 100, 120, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 1, 0, 0,\n            -1, 0, 0,\n            5700,\n            400, 200, 120, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 1, 0, 0,\n            -1, 0, 0,\n            8000,\n            500, 200, 120, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 1, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber],\n            isoZoneNumber indicates how many ISO Zone supported,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber] indicate there is\n            an array of BlurlessAlgoParamsByIso_t to each ISO value"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx362.face",
+    "Type": "Int32",
+    "Count": "161",
+    "Value": "\n            8,\n            100,\n            100, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            1, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            200,\n            100, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            1, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            100, 100, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            200, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            300, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            300, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            6000,\n            300, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx586",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 130, 100, 0, 0, 1, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            300,\n            0, 0, 50, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 110, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 120, 0, 0, 0, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            100, 100, 120, 0, 0, 0, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            100, 100, 140, 0, 0, 0, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            300, 100, 160, 0, 0, 0, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            300, 100, 160, 0, 0, 0, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 180, 0, 0, 0, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            400, 200, 170, 0, 0, 0, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx586.fusion",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 0, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 110, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            100, 100, 140, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            300, 100, 160, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            300, 100, 200, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 180, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            400, 200, 170, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx586.face",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 130, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            300,\n            0, 0, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 80, 100, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            200, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            200, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            300, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            300, 100, 130, 0, 0, 1, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 160, 0, 0, 1, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            400, 200, 170, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx586.face.fusion",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 0, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 80, 100, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            200, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            200, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            300, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            300, 100, 130, 0, 0, 1, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 160, 0, 0, 1, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            400, 200, 170, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx319",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 0, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 110, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            100, 100, 140, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            200, 100, 160, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            200, 100, 200, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 180, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            300, 200, 170, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx319.fusion",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 0, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 110, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            100, 100, 140, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            200, 100, 160, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            200, 100, 200, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 180, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            300, 200, 170, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx319.face",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 100, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 100, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            200, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            200, 100, 100, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            300, 100, 100, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            300, 100, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            400, 200, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx319.face.fusion",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 100, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 100, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            200, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            200, 100, 100, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            300, 100, 100, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            300, 100, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            400, 200, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.s5k3m5sx",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            100, 0, 200, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 300, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 200, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            100, 100, 140, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            200, 100, 160, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            200, 100, 200, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 180, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            300, 200, 170, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.s5k3m5sx.face",
+    "Type": "Int32",
+    "Count": "201",
+    "Value": "\n            10,\n            100,\n            0, 0, 200, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 50, 150, 0, 0, 0, 15, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            90, 120, 130, 0, 0, 0, 25, 1, 0, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            85, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            2, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            120, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            200, 100, 140, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            200, 100, 160, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            200, 100, 200, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 180, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            300, 200, 170, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.s5kgw1",
+    "Type": "Int32",
+    "Count": "221",
+    "Value": "\n            11,\n            100,\n            0, 0, 150, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            300,\n            30, 0, 150, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            500,\n            30, 0, 150, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 1, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            350, 100, 110, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            400, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            100, 100, 120, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            200, 100, 120, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            200, 100, 120, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 100, 130, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            300, 200, 140, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.s5kgw1.face",
+    "Type": "Int32",
+    "Count": "221",
+    "Value": "\n            11,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            300,\n            30, 0, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            500,\n            30, 0, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 1, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 110, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            400, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            100, 100, 120, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            200, 100, 120, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            200, 100, 120, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            350, 100, 130, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            12000,\n            350, 200, 140, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.hi846",
+    "Type": "Int32",
+    "Count": "181",
+    "Value": "\n            9,\n            100,\n            0, 0, 100, 0, 0, 1, 15, 1, 0, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 80, 100, 0, 0, 1, 20, 1, 0, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 110, 0, 0, 1, 25, 1, 0, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 120, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            100, 100, 130, 0, 0, 2, 30, 1, 0, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            150, 100, 120, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            200, 120, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            300, 140, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            300, 140, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.hi846.face",
+    "Type": "Int32",
+    "Count": "181",
+    "Value": "\n            9,\n            100,\n            0, 0, 100, 0, 0, 0, 15, 1, 0, 0,\n            2, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400,\n            0, 100, 100, 0, 0, 0, 20, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            800,\n            100, 100, 100, 0, 0, 0, 25, 1, 0, 0,\n            3, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            1600,\n            100, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400,\n            200, 100, 100, 0, 0, 1, 30, 1, 0, 0,\n            3, 2, 0, 0, 0, 0,\n            -1, 0, 0,\n            3200,\n            200, 100, 100, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            350, 100, 100, 0, 0, 2, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            350, 100, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            8000,\n            450, 100, 100, 0, 0, 3, 30, 1, 0, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx616",
+    "Type": "Int32",
+    "Count": "141",
+    "Value": "\n            7,\n            100,\n            100, 0, 60, 0, 0, 3, 25, 0, 1, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            300,\n            100, 100, 60, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            700,\n            200, 100, 100, 0, 0, 3, 25, 0, 1, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            1300,\n            200, 150, 100, 0, 0, 3, 25, 0, 1, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            2000,\n            100, 200, 80, 0, 0, 3, 20, 0, 1, 0,\n            4, 3, 2, 1, 0, 0,\n            -1, 0, 0,\n            2700,\n            200, 200, 50, 0, 0, 3, 20, 0, 1, 0,\n            4, 3, 2, 1, 0, 0,\n            -1, 0, 0,\n            3100,\n            250, 200, 50, 2, 0, 3, 20, 0, 1, 0,\n            4, 3, 2, 1, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.iso.imx616.face",
+    "Type": "Int32",
+    "Count": "181",
+    "Value": "\n            9,\n            8000,\n            300, 100, 100, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            5700,\n            100, 100, 100, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            4000,\n            100, 100, 100, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            2700,\n            70, 50, 100, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            2100,\n            40, 50, 80, 0, 0, 3, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            1300,\n            30, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            700,\n            20, 0, 60, 0, 0, 3, 25, 0, 1, 0,\n            2, 1, 1, 0, 0, 0,\n            -1, 0, 0,\n            300,\n            0, 0, 60, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100,\n            0, 0, 60, 0, 0, 3, 30, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            BlurlessAlgoParamsByIso_t[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.ratio.imx576",
+    "Type": "Int32",
+    "Count": "607",
+    "Value": "\n            6,\n            2700,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2100,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            1300,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            700,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            300,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            blurlessParamsIsoToRatio[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.blurless.ratio.s5kgd1sp",
+    "Type": "Int32",
+    "Count": "607",
+    "Value": "\n            6,\n            3100,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 60, 50, 80, 0, 0, 2, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            2200,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 30, 50, 80, 0, 0, 2, 25, 0, 1, 0,\n            4, 3, 2, 0, 0, 0,\n            -1, 0, 0,\n            1500,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 20, 50, 80, 0, 0, 2, 25, 0, 1, 0,\n            3, 2, 1, 0, 0, 0,\n            -1, 0, 0,\n            900,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 20, 30, 80, 0, 0, 2, 25, 0, 1, 0,\n            2, 1, 1, 0, 0, 0,\n            -1, 0, 0,\n            500,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 0, 0, 80, 0, 0, 2, 25, 0, 1, 0,\n            2, 1, 0, 0, 0, 0,\n            -1, 0, 0,\n            100,\n            4800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            2400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            800, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            400, 0, 0, 80, 0, 0, 3, 25, 0, 1, 0,\n            0, 0, 0, 0, 0, 0,\n            -1, 0, 0,\n            100, 0, 0, 80, 0, 0, 1, 25, 0, 1, 0,\n            1, 1, 0, 0, 0, 0,\n            -1, 0, 0",
+    "Comment": "\n            isoZoneNumber,\n            blurlessParamsIsoToRatio[isoZoneNumber]"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.gesture",
+    "Type": "Float",
+    "Count": "6",
+    "Value": "2, 0.7, 1, 2, 0, 3",
+    "Comment": "maxHandNum, clsSmoothFactor, narutoGesture, detectionFreq, delayFrameCount, scaling"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.lsd",
+    "Type": "Float",
+    "Count": "4",
+    "Value": "5, 0.8, 10, 60",
+    "Comment": "frameNum, confidence, dirtyThreshold, frameThreshold"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.supereis.resetmap",
+    "Type": "Int32",
+    "Count": "1",
+    "Value": "1"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.pf.preview",
+    "Type": "Int32",
+    "Count": "9",
+    "Value": "0, 0, 0, 0, 0, 0, 0,\n            60,\n            1",
+    "Comment": "lceTonemapParam,\n              FrameNeedToSkip,\n              isSuppotPortrait"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.ancsegbase",
+    "Type": "Int32",
+    "Count": "3",
+    "Value": "1, 0, 120",
+    "Comment": "major, minor, patch"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.scportrait",
+    "Type": "Float",
+    "Count": "15",
+    "Value": "2500 /*estimateTime*/, 0 /*runTimeMemSize*/, 1200 /*isoIndoorFaceDarklight*/, 800 /*isoOutdoorFaceDarklight*/, 5000 /*isoFaceLowLight*/,\n            5000 /*isoFaceLowLightHighNoise*/, 2500 /*isoFaceNormalLight*/, 8000 /*isoHighIso*/, 0.18 /*scpFiltergradRatioHighIso*/, 1.1 /*scpHighgradPerMovingScene*/,\n            40 /*scpBrightAveLowLight*/, 0.09 /*scpHighgradPerOutOfFocus*/, 0.12 /*scpFiltergradRatioOutOfFocus*/, 30 /*scpFaceHighYaw*/, -30 /*scpFaceLowYaw*/",
+    "Comment": "params"
+  },
+  {
+    "VendorTag": "com.oplus.aps.params.isneeddelete",
+    "Type": "Int32",
+    "Count": "1",
+    "Value": "1"
+  },
+  {
+    "VendorTag": "com.oplus.fwkBeauty",
+    "Type": "Int32",
+    "Count": "1",
+    "Value": "1"
+  },
+  {
+    "VendorTag": "com.oplus.fwkOmoji",
+    "Type": "Int32",
+    "Count": "1",
+    "Value": "1"
+  },
+  {
+    "VendorTag": "com.aps.params.supereis.cropvalue",
+    "Type": "Float",
+    "Count": "1",
+    "Value": "1.01"
+  },
+  {
+    "VendorTag": "com.oplus.aps.autoPipeline",
+    "Type": "Int32",
+    "Count": "1",
+    "Value": "1"
+  },
+  {
+    "VendorTag": "com.ocs.camera.ipu.meishe.filter.support",
+    "Type": "Int32",
+    "Count": "1",
+    "Value": "1"
+  }
+]
